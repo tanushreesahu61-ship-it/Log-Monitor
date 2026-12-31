@@ -1,0 +1,16 @@
+{
+    "failed_attempts": 3,
+    "suspicious_ips": 1,
+    "total_alert": 1,
+    "services": {
+        "SSH": 3,
+        "SUDO": 0,
+        "CRON": 0,
+        "SYSTEM LOGIN": 0,
+        "PAM": 0,
+        "UNKNOWN": 0
+    },
+    "top_ips": {
+        "::1": 3
+    }
+}
