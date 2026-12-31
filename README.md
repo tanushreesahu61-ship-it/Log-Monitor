@@ -1,4 +1,4 @@
--------------------------------------------------------------------LOG MONITOR------------------------------------------------------------------------------
+----LOG MONITOR----
 A Python-based Linux security monitoring project built using Kali Linux. It monitors system logs, detects suspicious activities and displays security alerts through a live dashboard
 
 >>> FEATURES : 
@@ -20,15 +20,15 @@ A Python-based Linux security monitoring project built using Kali Linux. It moni
 - Colorama
 
 >>> PROJECT FILES :
-      Files                |           Description
+      Files                           Description
 ------------------------------------------------------------
-  main.py                  |   Main log monitoring program
-  dashboard.py             |  Security monitoring dashboard
-  report.py                |    Security report generation
-  dashboard_data.json      |     Dashboard data storage
+  main.py                   -    Main log monitoring program
+  dashboard.py              -  Security monitoring dashboard
+  report.py                 -   Security report generation
+  dashboard_data.json       -   Dashboard data storage
 -------------------------------------------------------------  
 
->>> RECUIREMENRS :
+>>> RECUIREMENTS :
 * Kali Linux or another compatible system-based Linux distribution.
 * Python3
 * Colorama Python Package
@@ -52,12 +52,12 @@ python3 report.py
 (Report can also be generate by terminating the main.py file using 'Ctrl + C')
 
 >>> LEARNING OUTCOME :
-~ Linux system live log monitoring
-~ Python subprocess integration
-~ Regular expression-based log parsing
-~ Security event analysis
-~ Authentication failure detection
-~ Basic security monitoring and reporting
+* Linux system live log monitoring
+* Python subprocess integration
+* Regular expression-based log parsing
+* Security event analysis
+* Authentication failure detection
+* Basic security monitoring and reporting
 
 >>> PROJECT STATUS :
 Completed a hand-on cybersecurity learning project using Kali Linux
